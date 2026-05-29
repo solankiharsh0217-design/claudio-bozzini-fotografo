@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { Phone, MapPin } from "lucide-react";
 import { SITE, NAV_LINKS } from "@/lib/constants";
@@ -9,14 +10,14 @@ export default function Footer() {
       <div className="max-w-6xl mx-auto px-6 py-16 grid grid-cols-1 md:grid-cols-3 gap-12">
         {/* Brand */}
         <div>
-          <div
-            className="font-script text-[#F472B6] mb-2 leading-none"
-            style={{ fontSize: "2.2rem" }}
-          >
-            {SITE.name}
-          </div>
-          <div className="font-sans-cb text-[10px] uppercase tracking-widest text-[#CA8A04] mb-4">
-            {SITE.role}
+          <div className="mb-5">
+            <Image
+              src="/images/logo.png"
+              alt={SITE.name}
+              width={110}
+              height={110}
+              className="object-contain brightness-0 invert opacity-90"
+            />
           </div>
           <p className="font-serif text-sm text-[#FDF2F8]/70 leading-relaxed">
             {SITE.description}

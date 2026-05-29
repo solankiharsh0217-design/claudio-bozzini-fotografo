@@ -29,28 +29,16 @@ export default function Navbar() {
     >
       <div className="max-w-6xl mx-auto px-6 flex items-center justify-between">
         {/* Logo */}
-        <Link href="/" className="flex items-center gap-3 cursor-pointer">
+        <Link href="/" className="flex items-center cursor-pointer">
           <Image
             src="/images/logo.png"
             alt={SITE.name}
-            width={48}
-            height={48}
-            className="object-contain mix-blend-multiply"
+            width={90}
+            height={90}
+            className={`object-contain transition-all duration-500 ${
+              scrolled ? "mix-blend-multiply" : "mix-blend-screen brightness-0 invert"
+            }`}
           />
-          <div className="hidden sm:block">
-            <div
-              className="font-script text-[#DB2777] leading-none"
-              style={{ fontSize: "1.5rem" }}
-            >
-              {SITE.name}
-            </div>
-            <div
-              className="font-sans-cb text-[#831843] uppercase tracking-widest"
-              style={{ fontSize: "0.6rem" }}
-            >
-              {SITE.role}
-            </div>
-          </div>
         </Link>
 
         {/* Desktop Nav */}
